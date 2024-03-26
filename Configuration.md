@@ -153,7 +153,7 @@ This document provides an in-depth explanation of all configuration options avai
 ### scale_enabled
 **Default:** false  
 **Description:** Enable or disable scaling of the video stream.  
-_**Scale height and width should be equal to the stream height and width set above.***_
+_**Scale height and width should be equal to the stream height and width set above.**_
 
 ### scale_width
 **Default:** 640 (pixels)  
