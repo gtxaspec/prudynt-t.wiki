@@ -1,4 +1,4 @@
-# Prudynt Configuration Wiki
+# Prudynt Configuration
 
 Welcome to the Prudynt Configuration Wiki! This document provides an in-depth explanation of all configuration options available in the Prudynt streamer. Each option allows for customization to best fit your device's requirements.
 
