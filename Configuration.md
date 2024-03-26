@@ -153,7 +153,7 @@ This document provides an in-depth explanation of all configuration options avai
 ### scale_enabled
 **Default:** false  
 **Description:** Enable or disable scaling of the video stream.
-** Scale height and width should be equal to the stream height and width. **
+** Scale height and width should be equal to the stream height and width set above. **
 
 ### scale_width
 **Default:** 640 (pixels)  
@@ -249,11 +249,13 @@ This document provides an in-depth explanation of all configuration options avai
 
 ### logo_width
 **Default:** 100 (pixels)  
-**Description:** Width of the logo image displayed in the OSD.
+**Description:** Width of the logo image displayed in the OSD. 
+** Must be specified for the logo to be correctly displayed **
 
 ### logo_height
 **Default:** 30 (pixels)  
 **Description:** Height of the logo image displayed in the OSD.
+** Must be specified for the logo to be correctly displayed **
 
 ---
 
