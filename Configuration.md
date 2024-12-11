@@ -112,38 +112,6 @@ This document provides an in-depth explanation of all configuration options avai
 **Default:** 60  
 **Description:** Maximum Group of Pictures size for the video stream.
 
-### osd_pos_x
-**Default:** 10  
-**Description:** X position (in pixels) for the On-Screen Display.
-
-### osd_pos_y
-**Default:** 10  
-**Description:** Y position (in pixels) for the On-Screen Display.
-
-### osd_pos_user_text_x
-**Default:** 900  
-**Description:** X position (in pixels) for user-defined text in the OSD.
-
-### osd_pos_user_text_y
-**Default:** 5  
-**Description:** Y position (in pixels) for user-defined text in the OSD.
-
-### osd_pos_uptime_x
-**Default:** 1600  
-**Description:** X position (in pixels) for the uptime display in the OSD.
-
-### osd_pos_uptime_y
-**Default:** 5  
-**Description:** Y position (in pixels) for the uptime display in the OSD.
-
-### osd_pos_logo_x
-**Default:** 1800  
-**Description:** X position (in pixels) for the logo in the OSD.
-
-### osd_pos_logo_y
-**Default:** 1030  
-**Description:** Y position (in pixels) for the logo in the OSD.
-
 ### rotation
 **Default:** 0  
 **Options:** 0 (no rotation), 1 (90 degrees), 2 (270 degrees)  
@@ -186,6 +154,8 @@ _**Scale height and width should be equal to the stream height and width set abo
 ---
 
 ## On-Screen Display (OSD) Settings
+
+These can be set under a `osd` property for each stream.
 
 ### enabled
 **Default:** true  
@@ -256,6 +226,38 @@ _**Must be specified for the logo to be correctly displayed**_
 **Default:** 30 (pixels)  
 **Description:** Height of the logo image displayed in the OSD.  
 _**Must be specified for the logo to be correctly displayed**_
+
+### pos_time_x
+**Default:** 8
+**Description:** X position (in pixels) for the time display in the OSD.
+
+### pos_time_y
+**Default:** 8
+**Description:** Y position (in pixels) for the time display in the OSD.
+
+### pos_user_text_x
+**Default:** 0
+**Description:** X position (in pixels) for user-defined text in the OSD.
+
+### pos_user_text_y
+**Default:** 8
+**Description:** Y position (in pixels) for user-defined text in the OSD.
+
+### pos_uptime_x
+**Default:** -8
+**Description:** X position (in pixels) for the uptime display in the OSD.
+
+### pos_uptime_y
+**Default:** 8
+**Description:** Y position (in pixels) for the uptime display in the OSD.
+
+### pos_logo_x
+**Default:** -8
+**Description:** X position (in pixels) for the logo in the OSD.
+
+### pos_logo_y
+**Default:** -8
+**Description:** Y position (in pixels) for the logo in the OSD.
 
 ---
 
